@@ -1,0 +1,165 @@
+{
+  "brand": "Zoe Accessories and Gifts",
+  "contactMode": "facebook",
+  "phone": "",
+  "displayPhone": "+96170099622",
+  "instagram": "https://www.facebook.com/111441361680073/",
+  "hours": "Contact the business for hours",
+  "hero": "/images/photo-c5284c4a6e5f89a2.jpg",
+  "story": "/images/photo-fc0220a0ad08c5fc.jpg",
+  "galleryImages": [
+    "/images/photo-c5284c4a6e5f89a2.jpg",
+    "/images/photo-e901438c61bf759a.jpg",
+    "/images/photo-7fe75bfdf4d2e360.jpg",
+    "/images/photo-98cf2d918067aec8.jpg",
+    "/images/photo-2a1c1388f2644d96.jpg",
+    "/images/photo-0da20da539d11877.jpg",
+    "/images/photo-d16d8c1420781e10.jpg",
+    "/images/photo-fc0220a0ad08c5fc.jpg"
+  ],
+  "products": [
+    {
+      "id": "tree-outline-earrings",
+      "name": "Tree Outline Earrings",
+      "collection": "Earrings",
+      "audience": "The edit",
+      "family": "",
+      "description": "Gold-tone openwork Christmas-tree-shaped drop earrings. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 5,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-c5284c4a6e5f89a2.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1125521770272605/"
+    },
+    {
+      "id": "festive-charm-necklace",
+      "name": "Festive Charm Necklace",
+      "collection": "Necklaces",
+      "audience": "The edit",
+      "family": "",
+      "description": "A gold-tone chain with colourful seasonal charms, including a tree, snowman and gingerbread figure. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 8,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-e901438c61bf759a.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1125410203617095/"
+    },
+    {
+      "id": "green-bauble-earrings",
+      "name": "Green Bauble Earrings",
+      "collection": "Earrings",
+      "audience": "The edit",
+      "family": "",
+      "description": "Green ornament-shaped drop earrings with red bows and rows of pale bead-like accents. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 6,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-7fe75bfdf4d2e360.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1124609003697215/"
+    },
+    {
+      "id": "santa-hoop-earrings",
+      "name": "Santa Hoop Earrings",
+      "collection": "Earrings",
+      "audience": "The edit",
+      "family": "",
+      "description": "Red-bow drop earrings with gold-tone hoops and Santa figures. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 6,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-98cf2d918067aec8.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1124608460363936/"
+    },
+    {
+      "id": "santa-drop-earrings",
+      "name": "Santa Drop Earrings",
+      "collection": "Earrings",
+      "audience": "The edit",
+      "family": "",
+      "description": "Santa-shaped dangling earrings with star-like studs. The same photo also appears in an unpriced seasonal post. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 7,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-2a1c1388f2644d96.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1122591327232316/"
+    },
+    {
+      "id": "festive-bracelet-group",
+      "name": "Festive Bracelet Group",
+      "collection": "Bracelets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A photographed group of red, green and white beaded bracelets with festive charms. The caption quotes9$ for all; confirm the included set. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 9,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-0da20da539d11877.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1121605527330896/"
+    },
+    {
+      "id": "wreath-drop-earrings",
+      "name": "Wreath Drop Earrings",
+      "collection": "Earrings",
+      "audience": "The edit",
+      "family": "",
+      "description": "Dark wreath-shaped drop earrings with red studs and white bead-like accents. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 6,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-d16d8c1420781e10.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1121596657331783/"
+    },
+    {
+      "id": "festive-ring-selection",
+      "name": "Festive Ring Selection",
+      "collection": "Rings",
+      "audience": "The edit",
+      "family": "",
+      "description": "Santa, snowflake, reindeer and Christmas-tree ring designs. Caption quotes3$ each or10$ all; the displayed price is per ring. Contact the business to confirm current availability and details.",
+      "notes": [],
+      "price": 3,
+      "sizes": [
+        "Confirm with the business"
+      ],
+      "images": [
+        "/images/photo-fc0220a0ad08c5fc.jpg"
+      ],
+      "source": "https://www.facebook.com/111441361680073/posts/1120611234096992/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Beirut, Lebanon",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Zoe+Accessories+and+Gifts+Beirut"
+    }
+  ]
+}

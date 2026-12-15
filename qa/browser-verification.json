@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "slug": "zoe-accessories",
+  "date": "2026-12-15",
+  "tool": "Codex in-app browser",
+  "mobileWidths": [
+    390,
+    360
+  ],
+  "checks": [
+    "Prepared enquiry using synthetic customer details and quantity 2; reviewed product and price-to-confirm/subtotal output",
+    "Verified contact destination without sending a message",
+    "Saved item persistence",
+    "No-match collection search",
+    "Lookbook opens, advances image and closes",
+    "Removed selection to empty bag",
+    "390px home, collection, lookbook, contact and checkout: no horizontal overflow or broken loaded images",
+    "360px responsive layout"
+  ],
+  "screenshots": "Reviewed in chat; no local screenshot exports",
+  "limitations": "Local release preview only. No messages sent, orders placed or payment transactions.",
+  "fixes": []
+}
