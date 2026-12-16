@@ -104,7 +104,7 @@
     const count = bag.reduce((s, x) => s + x.quantity, 0);
     $$('[data-bag-count]').forEach(e => { e.textContent = count; if (e.classList.contains('counter')) e.hidden = !count; });
     $$('[data-saved-count]').forEach(e => { e.textContent = saved.length; e.hidden = !saved.length; });
-    $$('[data-save]').forEach(b => { const yes = saved.includes(b.dataset.save), p = product(b.dataset.save); b.disabled = false; b.setAttribute('aria-pressed', String(yes)); b.setAttribute('aria-label', (yes ? 'Unsave ' : 'Save ') + (p?.name || 'piece')); if (b.classList.contains('detail-save')) { const text = [...b.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim()); if (text) text.textContent = yes ? ' Saved to your favourites' : ' Save to your favourites'; } });
+    $$('[data-save]').forEach(b => { const yes = saved.includes(b.dataset.save), p = product(b.dataset.save); b.disabled = false; b.setAttribute('aria-pressed', String(yes)); b.setAttribute('aria-label', (yes ? 'Unsave ' : 'Save ') + (p?.name || 'piece')); if (b.classList.contains('detail-save')) { const text = [...b.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim()); if (text) text.textContent = yes ? (b.dataset.savedText || ' Saved to your favourites') : (b.dataset.saveText || ' Save to your favourites'); } });
     $$('[data-add-form] button[type="submit"]').forEach(b => { b.disabled = false; });
     $$('[data-saved-slot]').forEach(e => { e.hidden = !saved.includes(e.dataset.savedSlot); });
     const emptySaved = $('[data-empty-saved]'); if (emptySaved) emptySaved.hidden = !!saved.length;
@@ -132,7 +132,7 @@
       const previous = bag.find(x => x.id === p.id && x.size === size);
       if ((previous?.quantity || 0) + quantity > 10 || bag.reduce((s, x) => s + x.quantity, 0) + quantity > 30) { notify('You can request up to 10 of each piece and 30 items per bag. Contact Zoe Accessories and Gifts for larger orders.'); return; }
       if (previous) previous.quantity += quantity; else bag.push({ id: p.id, size, quantity });
-      const ok = persist(BAG, bag); refresh(); invalidateDraft(); confirmAdded($('button[type="submit"]', form)); $$('[data-open="bag-dialog"]').forEach(pop); if (ok) setTimeout(() => openDialog('bag-dialog'), 450);
+      const ok = persist(BAG, bag); refresh(); invalidateDraft(); confirmAdded($('button[type="submit"]', form)); $$('[data-open="bag-dialog"]').forEach(pop); if (ok) { if (form.dataset.buyNow) location.href = '/checkout'; else setTimeout(() => openDialog('bag-dialog'), 450); }
     }));
     window.addEventListener('storage', e => { if (e.key === BAG || e.key === SAVED || e.key === null) { sanitise(); refresh(); invalidateDraft(); } });
     const checkout = $('#checkout-form');
